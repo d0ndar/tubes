@@ -1,0 +1,34 @@
+{
+  "thresholds": {
+    "hit_rate_at_3": 0.9,
+    "extraction_accuracy": 0.9,
+    "latency_sec": 1.0
+  },
+  "manual_check_used": false,
+  "splits": [
+    {
+      "split": "train",
+      "n_queries": 364,
+      "hit_rate_at_3": 0.7967,
+      "extraction_accuracy_proxy": 1.0,
+      "latency_mean_sec": 0.0636,
+      "latency_p95_sec": 0.0739
+    },
+    {
+      "split": "val",
+      "n_queries": 52,
+      "hit_rate_at_3": 0.7308,
+      "extraction_accuracy_proxy": 1.0,
+      "latency_mean_sec": 0.053,
+      "latency_p95_sec": 0.0658
+    },
+    {
+      "split": "test",
+      "n_queries": 105,
+      "hit_rate_at_3": 0.8571,
+      "extraction_accuracy_proxy": 1.0,
+      "latency_mean_sec": 0.0514,
+      "latency_p95_sec": 0.0608
+    }
+  ]
+}

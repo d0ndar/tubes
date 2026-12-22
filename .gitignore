@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtualenv
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Данные — не коммитим (чисто, как ты хотел)
+data/
+data/raw/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# HF-кеш (модели)
+.cache/
+huggingface/
